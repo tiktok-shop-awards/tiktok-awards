@@ -375,12 +375,24 @@
 
     function isFeishuEnvironment() {
       return /Lark|Feishu/i.test(navigator.userAgent)
-        || Boolean(window.tt && window.tt.requestAuthCode);
+        || Boolean(window.tt && (
+          window.tt.requestAuthCode
+          || window.tt.requestAccess
+          || window.tt.sendMessageCard
+          || window.tt.env
+        ));
+    }
+
+    function hasAuthApi() {
+      return Boolean(window.tt && (
+        typeof window.tt.requestAuthCode === 'function'
+        || typeof window.tt.requestAccess === 'function'
+      ));
     }
 
     function loadFeishuSdk() {
       return new Promise((resolve, reject) => {
-        if (window.tt && window.tt.requestAuthCode) {
+        if (hasAuthApi()) {
           resolve();
           return;
         }
@@ -406,7 +418,7 @@
         const startedAt = Date.now();
 
         function check() {
-          if (window.tt && window.tt.requestAuthCode) {
+          if (hasAuthApi()) {
             resolve();
             return;
           }
@@ -421,27 +433,46 @@
       });
     }
 
-    function requestAuthCode() {
+    function requestAuthCredential() {
       return new Promise((resolve, reject) => {
+        const useRequestAccess = Boolean(
+          window.tt
+          && typeof window.tt.requestAuthCode !== 'function'
+          && typeof window.tt.requestAccess === 'function'
+        );
+        const method = useRequestAccess ? 'requestAccess' : 'requestAuthCode';
         const timeout = window.setTimeout(() => {
-          reject(new Error('AUTH_CODE_TIMEOUT'));
+          reject(new Error('AUTH_REQUEST_TIMEOUT'));
         }, REQUEST_TIMEOUT_MS);
 
-        window.tt.requestAuthCode({
-          appId: APP_ID,
+        const options = {
           success(result) {
             window.clearTimeout(timeout);
-            if (result && result.code) {
-              resolve(result.code);
+            const code = result && (result.code || result.authCode || result.auth_code);
+            if (code) {
+              resolve(code);
               return;
             }
-            reject(new Error('AUTH_CODE_MISSING'));
+            reject(new Error(
+              useRequestAccess
+                ? 'AUTH_ACCESS_NOT_VERIFIABLE'
+                : 'AUTH_CODE_MISSING'
+            ));
           },
           fail() {
             window.clearTimeout(timeout);
-            reject(new Error('AUTH_CODE_FAILED'));
+            reject(new Error('AUTH_REQUEST_FAILED'));
           }
-        });
+        };
+
+        if (useRequestAccess) {
+          options.appID = APP_ID;
+          options.scopeList = [];
+        } else {
+          options.appId = APP_ID;
+        }
+
+        window.tt[method](options);
       });
     }
 
@@ -461,6 +492,41 @@
       }
     }
 
+    function getInternalStatus(body) {
+      if (!body) return 'missing';
+
+      const candidates = [
+        body.is_internal,
+        body.isInternal,
+        body.internal,
+        body.is_byte_internal,
+        body.isByteInternal,
+        body.is_bytdance_internal,
+        body.isByteDanceInternal,
+        body.byte_internal,
+        body.bytedance_internal,
+        body.data && body.data.is_internal,
+        body.data && body.data.isInternal,
+        body.data && body.data.internal,
+        body.data && body.data.is_byte_internal,
+        body.data && body.data.isByteInternal,
+        body.data && body.data.is_bytdance_internal,
+        body.data && body.data.isByteDanceInternal,
+        body.data && body.data.byte_internal,
+        body.data && body.data.bytedance_internal
+      ];
+
+      for (const value of candidates) {
+        if (value === true || value === 'true' || value === 1 || value === '1') return true;
+        if (value === false || value === 'false' || value === 0 || value === '0') return false;
+      }
+
+      if (body.code === 'FORBIDDEN' || body.code === 'NOT_INTERNAL' || body.code === 'UNAUTHORIZED') {
+        return false;
+      }
+      return 'missing';
+    }
+
     async function login(authCode) {
       const response = await fetchWithTimeout(LOGIN_ENDPOINT, {
         method: 'POST',
@@ -473,7 +539,7 @@
       }
 
       const body = await response.json();
-      if (!body || body.success !== true || !body.data || body.data.is_internal !== true) {
+      if (!body || body.success !== true || getInternalStatus(body) !== true) {
         throw new Error('LOGIN_NOT_INTERNAL');
       }
     }
@@ -498,8 +564,9 @@
       const code = error && error.message ? error.message : '';
       if (code === 'SDK_LOAD_FAILED') return '飞书 SDK 加载失败';
       if (code === 'AUTH_API_UNAVAILABLE') return '当前窗口没有可用的飞书授权能力';
-      if (code === 'AUTH_CODE_TIMEOUT') return '获取飞书授权码超时';
-      if (code === 'AUTH_CODE_MISSING' || code === 'AUTH_CODE_FAILED') return '未能取得飞书授权码';
+      if (code === 'AUTH_REQUEST_TIMEOUT') return '获取飞书授权凭证超时';
+      if (code === 'AUTH_ACCESS_NOT_VERIFIABLE') return '飞书已授予应用访问，但未返回后端可验证的登录凭证';
+      if (code === 'AUTH_CODE_MISSING' || code === 'AUTH_REQUEST_FAILED') return '未能取得飞书授权凭证';
       if (code === 'LOGIN_NOT_INTERNAL') return '登录成功，但未通过内部员工校验';
       if (code.startsWith('LOGIN_HTTP_')) return '登录接口返回 ' + code.replace('LOGIN_HTTP_', 'HTTP ');
       if (code.startsWith('DATA_HTTP_')) return '数据接口返回 ' + code.replace('DATA_HTTP_', 'HTTP ');
@@ -525,7 +592,7 @@
         setStep('environment', 'success', '通过', '当前窗口具备飞书授权能力');
 
         setStep('login', 'running', '检查中', '正在进行内部飞书登录');
-        const authCode = await requestAuthCode();
+        const authCode = await requestAuthCredential();
         await login(authCode);
         setStep('login', 'success', '通过', '后台确认了内部飞书身份');
 
