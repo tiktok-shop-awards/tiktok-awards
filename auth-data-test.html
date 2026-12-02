@@ -392,24 +392,63 @@
 
     function loadFeishuSdk() {
       return new Promise((resolve, reject) => {
-        if (hasAuthApi()) {
+        if (window.h5sdk || hasAuthApi()) {
           resolve();
           return;
         }
 
         const existing = document.querySelector('script[data-feishu-sdk]');
         if (existing) {
-          existing.addEventListener('load', resolve, { once: true });
-          existing.addEventListener('error', reject, { once: true });
+          if (existing.dataset.loaded === 'true') {
+            resolve();
+            return;
+          }
+          existing.addEventListener('load', () => resolve(), { once: true });
+          existing.addEventListener(
+            'error',
+            () => reject(new Error('SDK_LOAD_FAILED')),
+            { once: true }
+          );
           return;
         }
 
         const script = document.createElement('script');
         script.src = FEISHU_SDK;
         script.dataset.feishuSdk = 'true';
-        script.onload = resolve;
+        script.onload = () => {
+          script.dataset.loaded = 'true';
+          resolve();
+        };
         script.onerror = () => reject(new Error('SDK_LOAD_FAILED'));
         document.head.appendChild(script);
+      });
+    }
+
+    function waitForSdkReady() {
+      if (hasAuthApi() || !window.h5sdk || typeof window.h5sdk.ready !== 'function') {
+        return Promise.resolve();
+      }
+
+      return new Promise((resolve, reject) => {
+        let settled = false;
+        const timeout = window.setTimeout(() => {
+          if (settled) return;
+          settled = true;
+          reject(new Error('SDK_READY_TIMEOUT'));
+        }, REQUEST_TIMEOUT_MS);
+
+        try {
+          window.h5sdk.ready(() => {
+            if (settled) return;
+            settled = true;
+            window.clearTimeout(timeout);
+            resolve();
+          });
+        } catch (error) {
+          settled = true;
+          window.clearTimeout(timeout);
+          reject(new Error('SDK_READY_FAILED'));
+        }
       });
     }
 
@@ -563,6 +602,8 @@
     function friendlyError(error) {
       const code = error && error.message ? error.message : '';
       if (code === 'SDK_LOAD_FAILED') return '飞书 SDK 加载失败';
+      if (code === 'SDK_READY_TIMEOUT') return '等待飞书授权组件初始化超时';
+      if (code === 'SDK_READY_FAILED') return '飞书授权组件初始化失败';
       if (code === 'AUTH_API_UNAVAILABLE') return '当前窗口没有可用的飞书授权能力';
       if (code === 'AUTH_REQUEST_TIMEOUT') return '获取飞书授权凭证超时';
       if (code === 'AUTH_ACCESS_NOT_VERIFIABLE') return '飞书已授予应用访问，但未返回后端可验证的登录凭证';
@@ -588,6 +629,8 @@
         }
 
         await loadFeishuSdk();
+        setStep('environment', 'running', '检查中', '正在等待飞书授权组件初始化');
+        await waitForSdkReady();
         await waitForAuthApi();
         setStep('environment', 'success', '通过', '当前窗口具备飞书授权能力');
 
@@ -603,10 +646,12 @@
         showFinal('success', '三项检查全部通过。页面未展示或保存任何名单内容。');
       } catch (error) {
         const message = friendlyError(error);
-        if (document.getElementById('login-row').dataset.state === 'running') {
-          setStep('login', 'failure', '未通过', message);
-        } else if (document.getElementById('data-row').dataset.state === 'running') {
-          setStep('data', 'failure', '未通过', message);
+        const stepNames = ['environment', 'login', 'data'];
+        for (const stepName of stepNames) {
+          if (document.getElementById(stepName + '-row').dataset.state === 'running') {
+            setStep(stepName, 'failure', '未通过', message);
+            break;
+          }
         }
         showFinal('failure', message + '。这不会修改正式网站或业务数据。');
       } finally {
