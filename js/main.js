@@ -858,7 +858,7 @@ let _manifestCache = null;
 let _manifestPromise = null;
 const _chunkedFilePromises = new Map();
 const _jsonFilePromises = new Map();
-const CHUNK_VERSION = '20261020-employee-departments-modal-v1';
+const CHUNK_VERSION = '20261204-latam-q4-english-v2';
 
 async function loadManifest() {
   if (_manifestCache) return _manifestCache;
@@ -1248,6 +1248,13 @@ function getQ3IndividualAwardsYear(data, year) {
   return yearData['Q3 Individual Awards'] || [];
 }
 
+// Get Q4 individual awards (year-based structure, for LATAM 2026)
+function getQ4IndividualAwardsYear(data, year) {
+  const yearData = getYearData(data, year);
+  if (!yearData) return [];
+  return yearData['Q4 Individual Awards'] || [];
+}
+
 // Get H2 individual awards (year-based structure)
 function getH2IndividualAwardsYear(data, year) {
   const yearData = getYearData(data, year);
@@ -1266,6 +1273,8 @@ function getLatamIndividualAwards(data, year, period) {
     return yearData['Q2 Individual Awards'] || [];
   } else if (period === 'Q3 Individual Awards') {
     return yearData['Q3 Individual Awards'] || [];
+  } else if (period === 'Q4 Individual Awards') {
+    return yearData['Q4 Individual Awards'] || [];
   } else if (period === 'H2 Individual Awards') {
     return yearData['H2 Individual Awards'] || [];
   }
@@ -1283,6 +1292,12 @@ function getAvailableLatamPeriods(data, year) {
   }
   if (yearData['Q2 Individual Awards'] && yearData['Q2 Individual Awards'].length > 0) {
     periods.push('Q2 Individual Awards');
+  }
+  if (yearData['Q3 Individual Awards'] && yearData['Q3 Individual Awards'].length > 0) {
+    periods.push('Q3 Individual Awards');
+  }
+  if (yearData['Q4 Individual Awards'] && yearData['Q4 Individual Awards'].length > 0) {
+    periods.push('Q4 Individual Awards');
   }
   if (yearData['H2 Individual Awards'] && yearData['H2 Individual Awards'].length > 0) {
     periods.push('H2 Individual Awards');
@@ -3650,7 +3665,7 @@ function renderRegionalAwards(data, containerId, period, region) {
         html = renderIndividualCards(quarterAwards, region, period);
       }
     }
-  } else if (period === 'Q4 Individual Awards') {
+  } else if (period === 'Q4 Individual Awards' && region !== 'latam') {
     // FS/POP Q4 BFCM个人奖 (H2 Individual Awards)
     const individualAwards = data['H2 Individual Awards'] || [];
     if (individualAwards.length === 0) {
@@ -3681,6 +3696,14 @@ function renderRegionalAwards(data, containerId, period, region) {
       html = NO_DATA;
     } else {
       html = renderIndividualCards(q3Awards, region, 'Q3');
+    }
+  } else if (period === 'Q4 Individual Awards') {
+    // LATAM Q4 individual awards (2026)
+    const q4Awards = getQ4IndividualAwardsYear(data, currentYear);
+    if (q4Awards.length === 0) {
+      html = NO_DATA;
+    } else {
+      html = renderIndividualCards(q4Awards, region, 'Q4');
     }
   } else if (period === 'H1 Project Awards') {
     const h1Awards = getH1ProjectAwardsYear(data, currentYear);

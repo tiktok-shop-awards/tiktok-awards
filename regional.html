@@ -737,7 +737,7 @@
   <script src="js/auth.js?v=20261021-enterprise-feishu-v4"></script>
   <script src="js/auth-helper-v21.js?v=20260914retry"></script>
   <script src="js/award-api.js?v=20260914internalonly"></script>
-  <script src="js/main.js?v=20261021-internal-feishu-share-v10"></script>
+  <script src="js/main.js?v=20261204-latam-q4-english-v2"></script>
   <script>
     // Regional page specific initialization
     const regionNames = {
@@ -796,9 +796,9 @@
       }
       if (region === 'latam') {
         if (year === '2026') {
-          return ['Q1 Individual Awards', 'Q2 Individual Awards', 'Q3 Individual Awards'].includes(requestedType)
+          return ['Q1 Individual Awards', 'Q2 Individual Awards', 'Q3 Individual Awards', 'Q4 Individual Awards'].includes(requestedType)
             ? requestedType
-            : 'Q1 Individual Awards';
+            : 'Q4 Individual Awards';
         }
         return ['Q1', 'Q2', 'Q3', 'Q4'].includes(requestedType) ? requestedType : 'Q1';
       }
@@ -923,16 +923,16 @@
         quarterToggle.style.display = 'block';
         
         if (currentYear === '2026') {
-          // 2026: show Q1 + Q2 + Q3 Individual Awards buttons
+          // 2026: show Q1 + Q2 + Q3 + Q4 Individual Awards buttons
           quarterButtons.classList.add('is-hidden');
           h1IndividualButton.classList.remove('is-hidden');
-          h1IndividualButton.innerHTML = '<button class="award-type-btn" data-type="Q1 Individual Awards">Q1<span class="btn-subtitle">Stellar Contributors</span></button><button class="award-type-btn" data-type="Q2 Individual Awards">Q2<span class="btn-subtitle">Stellar Contributors</span></button><button class="award-type-btn" data-type="Q3 Individual Awards">Q3<span class="btn-subtitle">Stellar Contributors</span></button>';
+          h1IndividualButton.innerHTML = '<button class="award-type-btn" data-type="Q1 Individual Awards">Q1<span class="btn-subtitle">Stellar Contributors</span></button><button class="award-type-btn" data-type="Q2 Individual Awards">Q2<span class="btn-subtitle">Stellar Contributors</span></button><button class="award-type-btn" data-type="Q3 Individual Awards">Q3<span class="btn-subtitle">Stellar Contributors</span></button><button class="award-type-btn" data-type="Q4 Individual Awards">Q4<span class="btn-subtitle">Stellar Contributors</span></button>';
           // Set active button
           h1IndividualButton.querySelectorAll('.award-type-btn').forEach(b => {
             b.classList.toggle('active', b.dataset.type === currentAwardType);
           });
-          if (!['Q1 Individual Awards', 'Q2 Individual Awards', 'Q3 Individual Awards'].includes(currentAwardType)) {
-            currentAwardType = 'Q1 Individual Awards';
+          if (!['Q1 Individual Awards', 'Q2 Individual Awards', 'Q3 Individual Awards', 'Q4 Individual Awards'].includes(currentAwardType)) {
+            currentAwardType = 'Q4 Individual Awards';
             h1IndividualButton.querySelectorAll('.award-type-btn').forEach(b => {
               b.classList.toggle('active', b.dataset.type === currentAwardType);
             });
@@ -1178,7 +1178,7 @@
               // Priority order: most recent first
               let priority = [];
               if (region === 'latam') {
-                priority = ['Q3 Individual Awards', 'Q2 Individual Awards', 'Q1 Individual Awards'];
+                priority = ['Q4 Individual Awards', 'Q3 Individual Awards', 'Q2 Individual Awards', 'Q1 Individual Awards'];
               } else if (isQuarterRegion) {
                 priority = ['Q4 Individual Awards', 'Q4', 'Q3', 'Q2', 'Q1'];
               } else if (currentYear === '2026' && ['sea', 'us', 'eu', 'fs'].includes(region)) {

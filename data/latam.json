@@ -1649,6 +1649,426 @@
           }
         ]
       }
+    ],
+    "Q4 Individual Awards": [
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "LSP Compensation Recovery and AI-assisted Claim Reconciliation",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Luiz Veloso",
+        "email": "luiz.duarte@bytedance.com",
+        "department": "Supply Chain and Logistics-Logistics Services-LATAM",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the Brazil compensation POC, Luiz drove a step change in LSP claim recovery. Through multiple rounds of negotiation and alignment with major LSPs on disputed cases, combined with AI-assisted analysis, Luiz raised the Brazil LSP compensation recovery rate from 59% to 77%, an improvement of about 18pp that significantly reduced logistics compensation costs.\n\nAdditionally, Luiz brought AI agents into complaint assessment and claim reconciliation, lifting Brazil case review capacity from 900 to 2,700 cases per day. The reconciliation agent helped the team absorb the surge in claims during the year-end campaign and clear the backlog left by past campaigns. Luiz also proactively shared these practices with the Mexico team, helping streamline LSP claim reconciliation across LATAM.",
+        "members": [
+          {
+            "name": "Luiz Veloso",
+            "email": "luiz.duarte@bytedance.com",
+            "department": "Supply Chain and Logistics-Logistics Services-LATAM"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Mexico T1 Customs Clearance Continuity",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "LiWei",
+        "email": "way.li@bytedance.com",
+        "department": "Supply Chain and Logistics-Cross-border Logistics Operations-Americas Operations",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "Wei kept Mexico cross-border fulfillment running through one of its most challenging quarters. With multiple T1 customs licenses expiring at once, unclear renewal policy, intensified customs inspections, and campaign volume peaking at the same time, Wei set a clear principle of no fulfillment disruption and built response plans for every scenario. Wei onboarded two new T1 clearance partners, HE and TMM, alongside Nexen, restarted the partnership with iMile, and adjusted order allocation weekly across the full chain.\n\nAdditionally, Wei worked with related teams to build a Mexico A1 channel as a fallback in case of a T1 shutdown, and held firm with the commercial team against vendor price increases to stay within budget. As a result, P95 customs clearance time improved from 90 hours in Q3 to 69 hours in Q4.",
+        "members": [
+          {
+            "name": "LiWei",
+            "email": "way.li@bytedance.com",
+            "department": "Supply Chain and Logistics-Cross-border Logistics Operations-Americas Operations"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Brazil Year-end Campaign Logistics Capacity Readiness",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Niko Chen",
+        "email": "chenming.88@bytedance.com",
+        "department": "Supply Chain and Logistics-LATAM Logistics Operations",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "Niko owned capacity readiness with Chinese logistics partners for the Brazil year-end campaign, covering capacity demand forecasting, the rollout of core sorting centers, and pickup resource planning across every stage. During the 9.9 and 10.10 campaigns, Niko quickly identified how holidays and payday affected order volume and adjusted the forecasting model accordingly, showing strong adaptability and data judgment.\n\nAdditionally, Niko built on lessons from earlier campaigns to keep refining the capacity forecasting model and worked closely with partners to secure capacity for the year-end campaign. Forecasts of daily and peak pickup volume proved accurate, effectively reducing capacity risk and keeping fulfillment stable throughout the campaign.",
+        "members": [
+          {
+            "name": "Niko Chen",
+            "email": "chenming.88@bytedance.com",
+            "department": "Supply Chain and Logistics-LATAM Logistics Operations"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "UG Strategy for Q4 Year-end Mega Campaigns",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Tianhai Chang",
+        "email": "tianhai.chang@bytedance.com",
+        "department": "Global E-Commerce-User & Promotion Growth-LATAM",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the UG POC for the Q4 year-end mega campaigns, Tianhai coordinated with campaign teams in both markets to manage requirements, monitor performance, and align on budgets and timelines, while bringing together the RIV, Free Shipping, and MAC teams to design campaign-specific experiments. During Brazil's 11.11 campaign, UG managed 52% of the total campaign budget for the first time.\n\nAdditionally, Tianhai partnered with the Asset Management team to run A/B tests and rigorously measure the incremental impact of UG strategies. The bundled UG strategies delivered a 6.6% incremental GMV uplift with only a 0.9pp increase in subsidy rate, achieving a marginal GMV ROAS of 2.92, above the overall 11.11 campaign ROAS of 2.65.",
+        "members": [
+          {
+            "name": "Tianhai Chang",
+            "email": "tianhai.chang@bytedance.com",
+            "department": "Global E-Commerce-User & Promotion Growth-LATAM"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "LATAM Campaign Creative Support",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Luka Zhuang",
+        "email": "luka.zhuang@bytedance.com",
+        "department": "Global E-Commerce-Design-Creative",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "Luka delivered high-quality creative support for LATAM campaigns with limited design capacity, covering five core campaigns including MX Buen Fin & Black Friday and BR 11.11 & Black Friday & 12.12, plus the Mexico Social Media initiative. To handle multiple campaigns running in parallel, Luka brought AI workflows into asset generation and creative iteration, and set up a structured vendor collaboration process from brief alignment to final approval, shortening production cycles and making creative support more scalable.\n\nAdditionally, Luka extended design support from campaign assets into social and creator content. During Mexico Buen Fin and Mega Noviembre, the initiative produced 74 official videos with 43.5M views and 34.8M reach, while the Creator Squad added 410 organic videos with 36.9M potential reach, amplifying the visibility and impact of the year-end campaign.",
+        "members": [
+          {
+            "name": "Luka Zhuang",
+            "email": "luka.zhuang@bytedance.com",
+            "department": "Global E-Commerce-Design-Creative"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "LATAM Year-end Campaign Product Strategy",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Sherry",
+        "email": "zhangzhili.sherry@bytedance.com",
+        "department": "Global E-Commerce-Product-LATAM Product",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the product POC for the LATAM year-end campaign, Sherry led product preparation and execution for Mexico Buen Fin and Brazil 11.11 and Black Friday across four areas: seller recruitment, traffic scale, promotional atmosphere, and subsidy gameplay. Product features delivered a cumulative A/B GMV uplift of 9.53% in Mexico and 5.08% in Brazil, rising to 12.22% and 10.68% including RIV.\n\nAdditionally, Sherry connected benefit messaging and subsidy flows between content and mall for the first time, drove RIV to launch before the campaign and become a core subsidy tool during it, and completed pre-campaign tests on placement coupons and gameplay. Working on site in LATAM with operations and engineering, Sherry adjusted product strategy in step with the campaign rhythm to keep execution on track.",
+        "members": [
+          {
+            "name": "Sherry",
+            "email": "zhangzhili.sherry@bytedance.com",
+            "department": "Global E-Commerce-Product-LATAM Product"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Brazil NF-e Invoice Validation and Tax Reform Readiness",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Caixu Chen",
+        "email": "caixuchen@bytedance.com",
+        "department": "Global E-Commerce-Product-Global Business Platform-Finance Product",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "Caixu played a key role in safeguarding the LATAM year-end campaign through the Brazil NF-e invoice validation flow. Since validation delays directly affect seller shipping and buyer fulfillment, Caixu proactively onboarded a new vendor and optimized the validation flow, reaching a 99.99% pass rate and effectively reducing the risk of shipping delays at peak while keeping the platform tax compliant.\n\nAdditionally, Caixu took an active part in Brazil tax reform readiness, assessing the impact on business flows, tax calculation, and invoice validation, and driving foundational capabilities such as multi-tax calculation and invoice amount validation. This work balanced campaign continuity with long-term tax capability building, laying a solid foundation for the full rollout of Brazil tax reform.",
+        "members": [
+          {
+            "name": "Caixu Chen",
+            "email": "caixuchen@bytedance.com",
+            "department": "Global E-Commerce-Product-Global Business Platform-Finance Product"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Creator Growth for LATAM Year-end Campaign",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Jingyi Zhu",
+        "email": "zhujingyi.0929@bytedance.com",
+        "department": "Global E-Commerce-Product-LATAM Product",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the creator growth POC, Jingyi drove the creator-side goals of the year-end campaign. Ahead of the campaign, Jingyi launched an upgraded creator campaign hub, where 83% of visiting creators added campaign products, contributing 17% of total product-adding UV and 23% of campaign product posting UV. During the campaign, the hub highlighted progress, incentives, and GMV tasks, and creators drove 23.4% of GMV for MX Buen Fin and 23.2% for BR 11.11.\n\nAdditionally, Jingyi added touchpoints across FYP, TikTok profiles, and product detail pages that operations teams could configure on their own. To close a gap in the Fashion category during BR 11.11 warm-up, Jingyi fast-tracked a Fashion commission boost, growing daily participating creators from 1,070 to 3,793 and daily GMV from $91.5K to $214K.",
+        "members": [
+          {
+            "name": "Jingyi Zhu",
+            "email": "zhujingyi.0929@bytedance.com",
+            "department": "Global E-Commerce-Product-LATAM Product"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Campaign Operations Agent for LATAM Marketing",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Zhuangwen Zhao",
+        "email": "zhaozhuangwen@bytedance.com",
+        "department": "Product R&D and Engineering-Global E-Commerce-LATAM-Mall Marketing",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the R&D POC for LATAM campaign marketing, Zhuangwen built operations agent capabilities across the before, during, and after phases of the year-end campaign, traveling on site to Brazil and Mexico to support the teams. Batch configuration and automated review for gameplay and Nova placements were used 382 times during the campaign, saving about 96 person-days, and 21 review runs surfaced and fixed more than 10 additional issues.\n\nAdditionally, Zhuangwen launched a Q&A bot that answered 252 campaign questions with about a 47% resolution rate, cutting response time from hours to minutes. Going beyond the original scope, Zhuangwen also built an off-platform price comparison skill that analyzed more than 1,000 competitor products, giving operations timely input to refine campaign strategy.",
+        "members": [
+          {
+            "name": "Zhuangwen Zhao",
+            "email": "zhaozhuangwen@bytedance.com",
+            "department": "Product R&D and Engineering-Global E-Commerce-LATAM-Mall Marketing"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Brazil Multi-carrier Allocation for Sellers",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Ling Hu",
+        "email": "huling.echo@bytedance.com",
+        "department": "Product R&D and Engineering-Global E-Commerce-Transaction and Supply Chain Logistics-Platform Logistics-Local Logistics",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the technical POC for Brazil multi-carrier allocation, Ling led the end-to-end technical design and brought together engineering, algorithm, and QA teams to deliver key capabilities. During the year-end campaign, the flexible order switching and automated simulation built by Ling enabled two smooth carrier switches for selected sellers, relieving pickup pressure at iMile and sorting capacity pressure at J&T, with risk kept under control throughout.\n\nAdditionally, the project improved Brazil's core logistics metrics. Pickup-to-delivery time for covered sellers dropped from 83 to 76 hours, cost per package fell from $1.51 to $1.47, and the aging and lost rate fell from 0.44% to 0.30%, reaching 303% of target. Ling also set up monitoring dashboards and AI-assisted analysis to keep rollout controlled and traceable.",
+        "members": [
+          {
+            "name": "Ling Hu",
+            "email": "huling.echo@bytedance.com",
+            "department": "Product R&D and Engineering-Global E-Commerce-Transaction and Supply Chain Logistics-Platform Logistics-Local Logistics"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Creator Campaign Hub and Black Friday Support",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Xiaotong Hu",
+        "email": "huxiaotong.apple@bytedance.com",
+        "department": "Product R&D and Engineering-Global E-Commerce-LATAM-Content E-Commerce",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "In the first year-end campaign as a new graduate, Xiaotong served as the R&D POC for the LATAM creator campaign hub and overcame cross time zone collaboration challenges. Creators visiting the hub had daily product-adding rates 43.7pp and 46.3pp higher in Mexico and Brazil, and posting rates 29.2pp and 46.6pp higher. Xiaotong also supported the launch of 21 key creator leaderboard contests, which drove a 34.9% year-over-year GMV increase among participating creators.\n\nAdditionally, while on site with the MX and BR creator operations teams, Xiaotong resolved more than 10 live configuration issues on the same day and verified 57 leaderboard contests and 10 reward-sharing events. When a release from another region caused task and budget issues in Mexico, Xiaotong stepped in to stop the loss, fixed the issue over the weekend, and followed through to root cause.",
+        "members": [
+          {
+            "name": "Xiaotong Hu",
+            "email": "huxiaotong.apple@bytedance.com",
+            "department": "Product R&D and Engineering-Global E-Commerce-LATAM-Content E-Commerce"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "LATAM Payment Partnership and Stability",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Heidi Wang",
+        "email": "wanghui.04919@bytedance.com",
+        "department": "Global Payment-Payment Service-Solution",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the overall payment lead for TikTok Shop LATAM in Brazil and Mexico, Heidi served as the core link between business, AM, and payment teams. In a market with complex local payment methods, volatile channels, and fast business growth, Heidi worked closely with AM teams to turn seller and buyer payment issues into concrete improvements, steadily raising payment success rates in both markets.\n\nAdditionally, Heidi led payment stability during the year-end campaign and channel incidents, bringing together cashier, channel, and risk teams right away to identify issues, stop losses, and run retrospectives, keeping core payment flows stable. Heidi also engaged local payment institutions and partners to bring new payment methods online, providing reliable support for LATAM's continued expansion.",
+        "members": [
+          {
+            "name": "Heidi Wang",
+            "email": "wanghui.04919@bytedance.com",
+            "department": "Global Payment-Payment Service-Solution"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "LATAM Pricing Error Governance and Seller Education",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Jiyuan Wei",
+        "email": "weijiyuan.lauren@bytedance.com",
+        "department": "Global E-Commerce-Governance and Experience-LATAM",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "Lauren advanced LATAM pricing error governance through proactive scans, order surge controls, and hourly follow-up, reducing seller losses and improving the buyer fulfillment experience during the year-end campaign. Together with other governance measures, this contributed to Brazil's SFCR dropping from 0.87% in Q3 to 0.69% in Q4, and Mexico's from 0.59% to 0.55%.\n\nAdditionally, Lauren drove AI-powered seller education by producing 15 localized educational videos that made platform policies easier to watch, understand, and share. Views of the policies covered by these videos increased tenfold, and satisfaction reached 92.2%, demonstrating strong ownership and consistent execution.",
+        "members": [
+          {
+            "name": "Jiyuan Wei",
+            "email": "weijiyuan.lauren@bytedance.com",
+            "department": "Global E-Commerce-Governance and Experience-LATAM"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Brazil Election Governance",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Rodrigo de Sousa Trindade",
+        "email": "rodrigotrindade@bytedance.com",
+        "department": "Global E-Commerce-Governance and Experience-LATAM",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As project lead for Brazil election governance, Rodrigo coordinated the Policy, Algorithm, LLM, Product, and Emergency Management teams to build an end-to-end workflow covering signal detection, enforcement, and sweeping. Rodrigo aligned the control principles with multiple TikTok departments and built the capability from the ground up, keeping the two-month project on track.\n\nAdditionally, TikTok Shop saw zero negative public sentiment during the Brazilian election, while competitors faced some. Political sellers and creators were exited in line with legal requirements to ensure 100% compliance, and spikes in content CCR were brought back to normal within two days.",
+        "members": [
+          {
+            "name": "Rodrigo de Sousa Trindade",
+            "email": "rodrigotrindade@bytedance.com",
+            "department": "Global E-Commerce-Governance and Experience-LATAM"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Data Science Support for LATAM Year-end Campaign",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Jeff Chen",
+        "email": "chenbing.jeff@bytedance.com",
+        "department": "Global E-Commerce-Data Science-AMS Data Science-LATAM",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the main DS POC for the Brazil and Mexico year-end campaigns, Jeff aligned with DE ahead of the campaign to secure data readiness and kept improving reporting processes and tools. Jeff also contributed valuable DS input to the campaign strategy group, particularly on product selection, by setting rules for manual selection supplements and dynamic product rotation.\n\nAdditionally, Jeff was fully engaged during the campaign, working closely with business teams, responding quickly to requests, and providing timely data insights to support decisions and strategy adjustments. Jeff also led by example within the team by coaching new DS members and sharing methods and experience, helping the whole team grow.",
+        "members": [
+          {
+            "name": "Jeff Chen",
+            "email": "chenbing.jeff@bytedance.com",
+            "department": "Global E-Commerce-Data Science-AMS Data Science-LATAM"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Mexico SME Enablement and Seller Library",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Anna Cristina Baez Leyva",
+        "email": "anna.baez@bytedance.com",
+        "department": "Global E-Commerce-LATAM Operations-Strategic Readiness and Business Communication",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "Anna was deeply involved in research for the Mexico Reventa and Resell project, providing valuable insights into industry developments and regulatory trends and helping monitor and mitigate potential risks. Anna also set up SME training programs with key local partners UNDP and the Coppel Foundation, delivering TikTok Shop training to more than 550 local SMEs and building partnerships with industry associations in states such as Tabasco and Oaxaca.\n\nAdditionally, Anna launched the Seller Library project, working with Ops and PR teams to select representative seller stories, develop materials, and produce videos. These videos will be used for PR media pitches and to support the GR team's meetings with senior government officials.",
+        "members": [
+          {
+            "name": "Anna Cristina Baez Leyva",
+            "email": "anna.baez@bytedance.com",
+            "department": "Global E-Commerce-LATAM Operations-Strategic Readiness and Business Communication"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "LATAM Supply-side Strategy",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Xinyi Xu",
+        "email": "xuxinyi.1996@bytedance.com",
+        "department": "Global E-Commerce-Strategy Analytics & Resource Management-LATAM",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "Xinyi made substantial contributions to LATAM supply-side strategy, leading the team to define standards for top merchants based on the overall market strategy. Xinyi conducted in-depth research tailored to the characteristics of different categories, and the resulting strategic recommendations and merchant lead lists gave direct, practical support to operations teams.\n\nAdditionally, Xinyi carried out rigorous research on competitive tracking and user insights, helping the team build a deeper understanding of the local market and make better-informed strategic decisions.",
+        "members": [
+          {
+            "name": "Xinyi Xu",
+            "email": "xuxinyi.1996@bytedance.com",
+            "department": "Global E-Commerce-Strategy Analytics & Resource Management-LATAM"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Renner and Hering Grand Opening Campaigns",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Thiago Phelipe Ribeiro",
+        "email": "thiago.ribeiro@bytedance.com",
+        "department": "Global E-Commerce-Brazil Operations-Fashion",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "Thiago delivered outstanding commercial results in Q4 while strengthening partnerships with some of Brazil's most important fashion brands. After 1.5 years of onboarding efforts, Thiago led the Renner Grand Opening Campaign, delivering $220K GMV at 245% of target and a 22x increase in daily GMV, which significantly strengthened the relationship with Renner and laid the foundation for an ambitious 2027 JBP.\n\nAdditionally, Thiago led the Hering Grand Opening Campaign, delivering $127K GMV at 248% of target while sustaining a 2x increase in daily GMV after the campaign. Thiago also supported the first LIVEs for Reserva and FARM and led strategic onboarding discussions with Arezzo.",
+        "members": [
+          {
+            "name": "Thiago Phelipe Ribeiro",
+            "email": "thiago.ribeiro@bytedance.com",
+            "department": "Global E-Commerce-Brazil Operations-Fashion"
+          }
+        ]
+      },
+      {
+        "award_type": "2026 Q4个人奖",
+        "period": "2026 Q4",
+        "quarter": "Q4",
+        "project_name": "Mexico Buen Fin Campaign",
+        "team_award": "LATAM Stellar Contributor",
+        "winner_name": "Mingyang Liu",
+        "email": "liumingyang.leo@bytedance.com",
+        "department": "Global E-Commerce-Mexico Operations-Central ops",
+        "region": "LATAM",
+        "original_region": "LATAM",
+        "bonus": "700",
+        "currency": "USD",
+        "reason": "As the campaign POC for Mexico Buen Fin, Mingyang drove end-to-end target setting, strategy development, project execution, and budget management. Under Mingyang's leadership, Buen Fin achieved 131.2% of its GMV target during the official campaign period, delivering a 107% uplift versus baseline and helping Mexico set a new daily GMV record.\n\nAdditionally, as the Live Showcase POC, Mingyang managed pre-campaign recruitment and strategic alignment, closely monitored performance during the campaign, and adjusted subsidy strategies in time. These efforts helped LIVE become the best-performing content type in GMV growth, with a 167% uplift.",
+        "members": [
+          {
+            "name": "Mingyang Liu",
+            "email": "liumingyang.leo@bytedance.com",
+            "department": "Global E-Commerce-Mexico Operations-Central ops"
+          }
+        ]
+      }
     ]
   }
 }
